@@ -1,4 +1,5 @@
 ## Interface: 16001
+## X-Curse-Project-ID: 1866932
 ## Title: Party Awards
 ## Notes: Dungeon recaps and a persistent trophy cabinet.
 ## Author: Kenny
