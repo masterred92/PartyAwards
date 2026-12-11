@@ -1,0 +1,3 @@
+local _, N = ...
+N.title = "Party Awards"
+N.tagline = "Every dungeon has a story."

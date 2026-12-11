@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: Party Awards
+## Notes: Dungeon recaps and a persistent trophy cabinet.
+## Author: Kenny
+## Version: 0.1.0-beta
+## SavedVariables: PartyAwardsDB
+## X-License: MIT
+## X-Website: https://github.com/masterred92/PartyAwards
+## X-Category: Miscellaneous
+Init.lua
+Common.lua
+Awards.lua
+Meter.lua
+Main.lua
+UI.lua
+View.lua
